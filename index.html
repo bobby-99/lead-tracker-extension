@@ -7,10 +7,24 @@
     <title>Lead-Tracker</title>
 </head>
 <body>
-    <input type="text" id="input-el">
-    <button id="btn">SAVE INPUT</button>
-    <ul id="ul-el">
-    </ul>
-    <script src="index.js"></script>
+    <main>
+        <label for="input-el" class="sr-only">URL</label>
+        <input type="text" id="input-el" placeholder="Enter URL..">
+
+        <label for="name-el" class="sr-only">Name or description</label>
+        <input type="text" id="name-el" placeholder="Enter name/description.."/>
+        
+        <div class="button-row">
+            <button id="save-btn">SAVE INPUT</button>
+            <button id="tab-btn">SAVE TAB</button>
+            <button id="delete-btn">CLEAR ALL</button>
+            <button id="export-btn" class="export-btn">EXPORT TO CSV</button>
+        </div>
+        
+        <ul id="ul-el">
+            <!-- rendered by js -->
+        </ul>
+        <script src="index.js"></script>
+    </main>
 </body>
 </html>
